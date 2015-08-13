@@ -4,4 +4,5 @@
 * Open the .sln file in the project dir.
 * Create a postgresql database somewhere
 * Edit all app.config files and set the parameters to the database you just created.
+* Do not, I repeat, DO NOT update npsql to 3.0.0. Nhibernate will not work.
 * You're all set! Run the unit tests :)
