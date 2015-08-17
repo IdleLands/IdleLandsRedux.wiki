@@ -1,4 +1,5 @@
 * Clone the project
+* Clone https://github.com/IdleLands/Custom-Assets.git into $ROOT$/assets
 * Install http://www.mono-project.com/download/#download-win
 * Install http://www.monodevelop.com/download/ (and it's dependencies, they are listed just above the link!)
 * Open the .sln file in the project dir.
