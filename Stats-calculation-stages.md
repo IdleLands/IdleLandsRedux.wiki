@@ -2,7 +2,7 @@
 As the stats calculation is an important part of the game and touches upon pretty much every class/personality/achievement/etc, it most certainly warrants its own page. On this page, I'll do my best to explain the calculation as well as the possibilities of the javascript.
 
 ## Overview
-`Base character ==> basic stats bonuses ==> dependent bonuses ==> overruling bonuses`
+`Base character ==> (hooks for basic) ==> basic stats bonuses ==> (hooks for dependent) ==> dependent bonuses ==> overruling bonuses`
 
 Above you see the 4 stages laid out. Aside from the first stage, a script can "subscribe" to any of the three stages, all of them are optional, though a script without any subscriptions is quite useless.
 
@@ -30,7 +30,8 @@ Example: Our Base character just had 60 hitpoints calculated from the previous s
 
 But what if you want to have a class that compliments a personality and doubles that personalities power? Or disable a personality entirely? NEXT!
 
-### Overruling bonuses
+### Hooks
 This is where stuff gets complicated but also Fun(tm). This stage has hooks into both the static bonus section as well as the dependent bonus section. These hooks apply before both those stages are activated, giving you some control over their actions. You can, for example, disable an items' static bonusses but double their dependent bonusses, by hooking into both stages.
 
-This stage also implements the same system as the dependent bonus stage, for if you want to make god-tier items or achievements, that set a characters' dex to 0 and adds 200% of his lost dex into wisdom.
+### Overruling bonuses
+This stage also implements the same system as the dependent bonus stage, for if you want to make god-tier items or achievements, that set a characters' dex to 0 and adds 200% of his lost dex into wisdom. Unlike the basic and dependent stages, this stage has no hooks and can thus not be altered.
