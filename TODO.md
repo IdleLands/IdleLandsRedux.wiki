@@ -1,6 +1,6 @@
 These features were present in the old IdleLands ([webfe ref](http://imgur.com/a/k5IHQ)):
 
-* [ ] Login/Register
+* [x] Login/Register
 * [ ] Maps
 * [ ] Combat
 * [ ] Personalities
