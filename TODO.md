@@ -23,7 +23,9 @@ These features were present in the old IdleLands ([webfe ref](http://imgur.com/a
 * [ ] Achievements
 * [ ] Statistic tracking
 * [ ] Equipment/inventory (10 slots + providence + trinket)
-* [x] Stats (10 base stats + all the misc. abilities)
+* [ ] Stats (10 base stats + all the misc. abilities)
+  * [x] Stats
+  * [ ] Misc abilities
 * [ ] Custom content (incl. advert events)
 * [ ] Priority points (not sure if I want to keep this)
 * [ ] Custom strings (not sure if I want to keep this)
