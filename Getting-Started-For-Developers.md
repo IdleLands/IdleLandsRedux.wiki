@@ -2,4 +2,4 @@ Hey There! And thanks for showing interest in this project. As this is a rather 
 
 However, if you want to dive right in, that's fine too. We strive to keep a handful of issues on our issue tracker labelled "for-starters". These are issues that are very isolated, quick to understand the scope of the issue and a solution that doesn't require changes throughout the entire program. These are meant for developers who would like to get to know our development process/guidelines or generally testing out the waters.
 
-We strive for an easy experience in helping out, but questions will undoubtedly arise. You can always ask around in [irc.freenode.org ##idlebot](http://webchat.freenode.net/?channels=%23idlebot) if you need real-time help. Though since we're humans too, we might be asleep and you'll have to wait until someone is awake.
+We strive for an easy experience in helping out, but questions will undoubtedly arise. You can always ask around in [irc.freenode.org ##idlebot](http://webchat.freenode.net/?channels=%23%23idlebot) if you need real-time help. Though since we're humans too, we might be asleep and you'll have to wait until someone is awake.
