@@ -1,4 +1,4 @@
-Hey There! And thanks for showing interest in this project. As this is a rather big and complex product, we urge you to first read important things like [The Architectural Overview](The Architectural Overview), [The Project Requirements](The Project Requirements) and [The Coding Guidelines](The Coding Guidelines).
+Hey There! And thanks for showing interest in this project. As this is a rather big and complex product, we urge you to first read important things like [The Architectural Overview](The Architectural Overview), [The Project Requirements](The Project Requirements), [[The Setup Guide|Setup Guide]] and [The Coding Guidelines](The Coding Guidelines).
 
 However, if you want to dive right in, that's fine too. We strive to keep a handful of issues on our issue tracker labelled ["for-starters"](https://github.com/IdleLands/IdleLandsRedux/labels/for%20starters). These are issues that are very isolated, quick to understand the scope of the issue and a solution that doesn't require changes throughout the entire program. These are meant for developers who would like to get to know our development process/guidelines or generally testing out the waters.
 
