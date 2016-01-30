@@ -1,0 +1,6 @@
+Most of this project is developed in C#. As such, the [Microsoft Guidelines](https://msdn.microsoft.com/en-us/library/ms229042.aspx) are the most known guidelines for the language and are used throughout this project. If you see a stylistic error in the code, feel free to make a PR just to fix it. Consistency is highly valued and since we're all humans, we're all likely to make errors.
+
+However, aside from coding guidelines, there are a couple of other project-specific decisions you need to be aware of:
+* Every project should have an according test project named thusly: IdleLandsRedux.NameOfProj.Tests
+* Every test project should be run in the travis build
+* The project is run and developed mostly from Linux, as such, the supported IDEs are [Monodevelop](http://monodevelop.com/) and [VSCode](https://code.visualstudio.com/). Visual Studio, while able to work with the mono compiler, is not supported. Any add-ins or code requiring Visual Studio will be promptly rejected until the code in question works with the supported IDEs. (so you can develop using your own IDE, it just has to also be tested and working with our official supported IDEs)
