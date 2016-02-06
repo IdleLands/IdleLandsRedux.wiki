@@ -26,8 +26,9 @@ Summarised:
 
 The previous IdleLands system could handle about 100(1) concurrent users before maintenance and performance became issues that hindered new features. 
 
+Summarised:
 * 1000 concurrent users(2)
 * Performance monitoring of multiple machines through one interface / program.
 
-(1) Not entirely sure about this number, but it most definitely isn't an order of magnitude bigger.
+(1) Not entirely sure about this number, but it most definitely isn't an order of magnitude bigger.  
 (2) This number will obviously go up the more we optimize the system.
