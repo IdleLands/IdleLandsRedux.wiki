@@ -32,7 +32,7 @@ The GameLogic is heavily dependent upon scriptable javascript. That means that t
 
 The Database of choice right now is [PostgreSQL](www.postgresql.org). Although PostgreSQL supports schema-less (or rather, dynamic schema) Databases, we've opted for an explicit schema approach with normal SQL. 
 
-As for accessing the Database, the project uses (NHibernate)[http://nhibernate.info/] with [FluentNhibernate](http://www.fluentnhibernate.org/) to easily define the schema.
+As for accessing the Database, the project uses [NHibernate](http://nhibernate.info/) with [FluentNhibernate](http://www.fluentnhibernate.org/) to easily define the schema.
 
 ## Misc
 ### Data contracts
